@@ -1,0 +1,6 @@
+age,gender,bmi,children,smoker,medical_history,family_medical_history,exercise_frequency,occupation,coverage_level,predicted_risk,confidence,face_amount,estimated_monthly_premium
+25,male,25.0,0,no,None,None,Occasionally,White collar,Basic,Select Preferred Non Tobacco,0.74,10000.0,15.0
+25,male,25.0,0,no,None,None,Never,White collar,Basic,Standard Non Tobacco,1.0,10000.0,16.67
+25,male,25.0,0,yes,None,None,Never,Blue collar,Basic,Standard Tobacco,0.96,10000.0,20.0
+25,male,22.0,0,yes,None,None,Rarely,White collar,Standard,Standard Tobacco,1.0,10000.0,20.0
+25,male,20.0,0,no,None,None,Never,Student,Premium,Select Preferred Non Tobacco,0.59,100000.0,150.0
